@@ -15,7 +15,7 @@ That gives access to the repo where the jars are stored. Now you need to add the
 
     dependencies {
         //other dependencies
-        compile "io.github.lunarwatcher.jvmi18n:jvmi18n:1.0.0"
+        compile "io.github.lunarwatcher.jvmi18n:jvmi18n:1.0.1"
     }
 
 And that's it! You may need to sync Gradle or whatever build system you are using to get it to fully update, but you should now be able to access the library, and get on to the actual setup of the code.
