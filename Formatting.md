@@ -72,7 +72,7 @@ The formatter itself has a bunch of different supported actions, and more will b
 * string
 
 # Supported operators
-`$[TYPE,OPERATOR2 "some text"]` - `$[integer,>2 "some text"]
+`$[TYPE,OPERATOR2 "some text"]` - `$[integer,>2 "some text"]`
 
 * <
 * >
